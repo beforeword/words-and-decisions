@@ -11,7 +11,7 @@
 
 В этой работе я разбираю, что происходит, когда по записи принимают решение о человеке. Допустим, чтобы получить помощь, в анкете вас просят повторить фразу о себе. Вы можете повторить её слово в слово. На каком основании от вас требуют признать, что написанное и есть вы?
 
-Кирилл Шебетов · Версия 1.4 · 3 октября 2026 года
+Кирилл Шебетов · Версия 1.4 · 3 октября 2026 года · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
 
 **[Читать исследование на beforeword.xyz](https://beforeword.xyz/research/words-and-decisions/)** · [Скачать PDF](https://github.com/beforeword/words-and-decisions/releases/download/v1.4/beforeword_words_and_decisions_RU.pdf) · [Скачать Word](https://github.com/beforeword/words-and-decisions/releases/download/v1.4/beforeword_words_and_decisions_RU.docx)
 

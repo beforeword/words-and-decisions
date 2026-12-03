@@ -2,7 +2,7 @@
 
 [Русский](proposal.ru.md) · [On the website](https://beforeword.xyz/research/words-and-decisions/en/) · [About this repository](../README.md) · [Materials and sources](sources.en.md) · [Public statements about AI](public-statements.en.md) · [Worked example](../examples/worked-case.en.md)
 
-Public proposal · Version 1.4 · 2026-10-03 · Kirill Shebetov
+Public proposal · Version 1.4 · 2026-10-03 · Kirill Shebetov · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
 
 Learned words, self-description and the grounds for demands. A public proposal with applications to AI and AGI.
 

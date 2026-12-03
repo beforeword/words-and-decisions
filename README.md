@@ -11,7 +11,7 @@ Why should anyone have to accept learned words and numbers as who they are, who 
 
 This study follows what happens when someone uses a description to make a decision about another person. A form might require you to repeat a sentence about yourself before you can go any further. You can repeat every word. What gives anyone the right to make your access to help depend on accepting that sentence as who you are?
 
-Kirill Shebetov · Version 1.4 · 3 October 2026
+Kirill Shebetov · Version 1.4 · 3 October 2026 · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
 
 **[Read the study on beforeword.xyz](https://beforeword.xyz/research/words-and-decisions/en/)** · [Download PDF](https://github.com/beforeword/words-and-decisions/releases/download/v1.4/beforeword_words_and_decisions_EN.pdf) · [Download Word](https://github.com/beforeword/words-and-decisions/releases/download/v1.4/beforeword_words_and_decisions_EN.docx)
 
