@@ -1,4 +1,4 @@
-<p><a href="https://beforeword.xyz/en/"><picture>
+<p><a href="https://beforeword.xyz/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/site-wordmark-dark.png">
   <img src="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/site-wordmark-light.png" width="152" alt="Beforeword">
 </picture></a></p>
@@ -7,13 +7,13 @@
 
 **English** · [Русский](README.ru.md)
 
-Why should anyone have to accept learned words and numbers as who they are, who other people are or what the world is? That question is at the heart of the [Beforeword proposal](https://beforeword.xyz/proposal/en/).
+Why should anyone have to accept learned words and numbers as who they are, who other people are or what the world is? That question is at the heart of the [Beforeword proposal](https://beforeword.xyz/proposal/).
 
 This study follows what happens when someone uses a description to make a decision about another person. A form might require you to repeat a sentence about yourself before you can go any further. You can repeat every word. What gives anyone the right to make your access to help depend on accepting that sentence as who you are?
 
 Kirill Shebetov · Version 1.4 · 3 October 2026 · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
 
-**[Read the study on beforeword.xyz](https://beforeword.xyz/research/words-and-decisions/en/)** · [Download PDF](https://github.com/beforeword/words-and-decisions/releases/download/v1.4/beforeword_words_and_decisions_EN.pdf) · [Download Word](https://github.com/beforeword/words-and-decisions/releases/download/v1.4/beforeword_words_and_decisions_EN.docx)
+**[Read the study on beforeword.xyz](https://beforeword.xyz/research/words-and-decisions/)** · [Download PDF](https://github.com/beforeword/words-and-decisions/releases/download/v1.4/beforeword_words_and_decisions_EN.pdf) · [Download Word](https://github.com/beforeword/words-and-decisions/releases/download/v1.4/beforeword_words_and_decisions_EN.docx)
 
 ## Read on GitHub
 
@@ -45,4 +45,4 @@ The ten public statements are an editorial selection, not a ranking of influence
 
 An objection does not require agreement with beforeword. Identify the passage, the reading or requirement being challenged, the grounds offered and the proposed change. See [contribution guidance](CONTRIBUTING.md) and [publication history](CHANGELOG.md).
 
-[Beforeword](https://beforeword.xyz/en/) also publishes [instructions for AI](https://github.com/beforeword/beforeword/blob/main/docs/ai-guide.en.md) with their own version history.
+[Beforeword](https://beforeword.xyz/) also publishes [instructions for AI](https://github.com/beforeword/beforeword/blob/main/docs/ai-guide.en.md) with their own version history.
