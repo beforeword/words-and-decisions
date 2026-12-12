@@ -1,4 +1,4 @@
-<p><a href="https://beforeword.xyz/"><picture>
+<p><a href="https://beforeword.xyz/ru/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/site-wordmark-dark.png">
   <img src="https://raw.githubusercontent.com/beforeword/beforeword/main/brand/site-wordmark-light.png" width="152" alt="Beforeword">
 </picture></a></p>
@@ -7,13 +7,13 @@
 
 [English](README.md) · **Русский**
 
-На каком основании от кого-либо с рождения требуют принимать выученные слова и числа за себя, за других или за сам мир? С этого вопроса начинается моё [предложение Beforeword](https://beforeword.xyz/proposal/).
+На каком основании от кого-либо с рождения требуют принимать выученные слова и числа за себя, за других или за сам мир? С этого вопроса начинается моё [предложение Beforeword](https://beforeword.xyz/ru/proposal/).
 
 В этой работе я разбираю, что происходит, когда по записи принимают решение о человеке. Допустим, чтобы получить помощь, в анкете вас просят повторить фразу о себе. Вы можете повторить её слово в слово. На каком основании от вас требуют признать, что написанное и есть вы?
 
 Кирилл Шебетов · Версия 1.4 · 3 октября 2026 года · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
 
-**[Читать исследование на beforeword.xyz](https://beforeword.xyz/research/words-and-decisions/)** · [Скачать PDF](https://github.com/beforeword/words-and-decisions/releases/download/v1.4/beforeword_words_and_decisions_RU.pdf) · [Скачать Word](https://github.com/beforeword/words-and-decisions/releases/download/v1.4/beforeword_words_and_decisions_RU.docx)
+**[Читать исследование на beforeword.xyz](https://beforeword.xyz/ru/research/words-and-decisions/)** · [Скачать PDF](https://github.com/beforeword/words-and-decisions/releases/download/v1.4/beforeword_words_and_decisions_RU.pdf) · [Скачать Word](https://github.com/beforeword/words-and-decisions/releases/download/v1.4/beforeword_words_and_decisions_RU.docx)
 
 ## Читать на GitHub
 
@@ -45,4 +45,4 @@
 
 Возражение не требует согласия с beforeword. Достаточно указать фрагмент, оспариваемое прочтение или требование, предложенные основания и запрошенное изменение. См. [порядок внесения замечаний](CONTRIBUTING.md#по-русски) и [историю публикации](CHANGELOG.md).
 
-[Beforeword](https://beforeword.xyz/) также публикует [инструкцию для ИИ](https://github.com/beforeword/beforeword/blob/main/docs/ai-guide.ru.md) с отдельной историей версий.
+[Beforeword](https://beforeword.xyz/ru/) также публикует [инструкцию для ИИ](https://github.com/beforeword/beforeword/blob/main/docs/ai-guide.ru.md) с отдельной историей версий.
