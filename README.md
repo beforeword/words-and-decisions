@@ -7,32 +7,50 @@
 
 **English** · [Русский](README.ru.md)
 
-Why should anyone have to accept learned words and numbers as who they are, who other people are or what the world is? That question is at the heart of the [Beforeword proposal](https://beforeword.xyz/proposal/).
-
-This study follows what happens when someone uses a description to make a decision about another person. A form might require you to repeat a sentence about yourself before you can go any further. You can repeat every word. What gives anyone the right to make your access to help depend on accepting that sentence as who you are?
-
 Kirill Shebetov · Version 1.4 · 3 October 2026 · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
 
-**[Read the study on beforeword.xyz](https://beforeword.xyz/research/words-and-decisions/)** · [Download PDF](https://github.com/beforeword/words-and-decisions/releases/download/v1.4/beforeword_words_and_decisions_EN.pdf) · [Download Word](https://github.com/beforeword/words-and-decisions/releases/download/v1.4/beforeword_words_and_decisions_EN.docx)
+> I don’t understand.
 
-## Read on GitHub
+That’s my handwriting. What have you just learned about me?
 
-- [Full text](docs/proposal.en.md) — 21 sections, including [using a label and accepting it as oneself](docs/proposal.en.md#03-self) and [eight proposed provisions](docs/proposal.en.md#13-proposal).
-- [One worked example](examples/worked-case.en.md) — follow a fictional course assessment from the student’s answer to the decision and its review.
-- [Ten public statements about AI](docs/public-statements.en.md) — the original wording, its context and what readers infer from it.
-- [Materials and sources](docs/sources.en.md) — the references used in the study and what each contributes.
+Now put back the line I cut off the top of the page.
 
-## What is proposed?
+> Copy the next line exactly.<br>
+> I don’t understand.
 
-“I”, “human”, “understanding”, “trust”, “AI”: first, written forms. A description, an assessment and a requirement are presented separately so that the wording and the grounds offered for each step can be examined.
+I got the assignment right. **Who decided I was writing about myself?**
 
-The proposal calls for the initial material, the added reading, its grounds, the rule for applying it and a way to challenge the step from description to decision to be shown together. Supplying grounds does not turn a description into what it describes or remove the proposed restriction on requiring anyone to accept that they are the written description.
+I made up this example for [*Who Answered for Me?*, the current web edition](https://beforeword.xyz/research/words-and-decisions/). This repository preserves the [original study, version 1.4](docs/proposal.en.md) and its [PDF and Word editions](#downloads).
 
-For AI, the proposal keeps the system description, the supplied response, the test conditions and result, the conclusion drawn, and permission for any subsequent action separate. Each connection requires its own grounds: a test result is not treated as permission to act. See [§10: responses labelled AI](docs/proposal.en.md#10-ai).
+## Who gets another try?
 
-The examination also applies to this publication’s own words, including “grounds”, “rule” and “decision”. Its provisions are proposed for public discussion; publishing them does not enact them.
+In the [worked example from version 1.4](examples/worked-case.en.md), I gave a fictional student a name, Anna, and wrote all five entries, including her answer.
 
-The ten public statements are an editorial selection, not a ranking of influence or public reaction. The worked case is constructed for the publication and does not report a procedure carried out by an organization.
+| What the record says | What to check |
+| --- | --- |
+| “What is 3 + 4?” — “8” | The sum is 7. The answer is wrong. |
+| “Anna does not understand the task” | Who added this assessment? What does comparing 8 with 7 tell us about Anna? |
+| Anna must accept that description of herself before she can continue. | Where does the course rule say that? |
+
+The [rule I wrote for this example](examples/worked-case.en.md#14-worked-rule) entitles Anna to another try with a new exercise. It explicitly says that she need not accept the assessment. The [review outcome](examples/worked-case.en.md#14-worked-outcome) says to give her that chance. Where is the record that she actually got it?
+
+## What I propose
+
+I learned the words other people used to tell me who I was. The same language is used to describe you, everyone else and the world. **No word becomes what it names.** No number, formula, diagnosis, court ruling or sentence in this study gets an exemption.
+
+I propose that no one be required to learn, repeat, understand or accept a language or descriptions of themselves, others or the world. Whoever imposes a requirement can drop it without waiting for anyone to learn how to refuse, explain a refusal or offer a substitute. Communication, education and help must remain available, including to anyone who disagrees with [beforeword](https://beforeword.xyz/proposal/).
+
+These are proposals for public discussion. Publishing them does not put them into effect. The distinction between words and what they name does not, by itself, decide what rules we should adopt.
+
+## Read the original study
+
+- [All 21 sections](docs/proposal.en.md) · [Using a label and accepting it as who you are](docs/proposal.en.md#03-self)
+- [Eight proposed provisions](docs/proposal.en.md#13-proposal) for showing the source, the interpretation someone added, the grounds for it, the rule used to reach a decision and how to challenge it.
+- [AI responses](docs/proposal.en.md#10-ai) · [Claims about AGI](docs/proposal.en.md#11-agi). What did the system return? Under what conditions? Who drew the conclusion, and who authorised the next action? A test score grants no such permission.
+- [Ten public statements about AI](docs/public-statements.en.md). I selected these passages to examine their wording in context. The selection does not measure influence or public opinion.
+- [Materials and sources](docs/sources.en.md) · [Applying the same questions to this study](docs/proposal.en.md#16-self-application), including the words “grounds”, “rule” and “decision”.
+
+<a id="downloads"></a>
 
 ## Download version 1.4
 

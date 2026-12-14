@@ -154,7 +154,8 @@ class Renderer:
             self.atom(self.data["author"], "author")])
 
     def proposal(self) -> str:
-        parts = ["# " + self.atom(self.data["title"], "title"), self.nav("proposal"), self.metadata(),
+        parts = ["# " + self.atom(self.data["title"], "title"), self.nav("proposal"),
+                 self.metadata() + " · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)",
                  self.atom(self.data["subtitle"], "subtitle"), self.atom(self.data["deck"], "deck"),
                  "## " + self.labels["contents"]]
         parts.append("\n".join(f'- [{i:02} · {text(s["title"])}](#{s["id"]})' for i, s in enumerate(self.data["sections"])))
