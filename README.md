@@ -5,7 +5,7 @@
 
 # Self-description and decisions based on records
 
-**English** · [Русский](README.ru.md)
+**English** · [Русский](README.ru.md) · [Reading Protocol](https://github.com/beforeword/protocol/blob/main/protocol/en.md)
 
 Kirill Shebetov · Version 1.4 · 3 October 2026 · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
 

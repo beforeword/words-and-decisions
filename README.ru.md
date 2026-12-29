@@ -5,7 +5,7 @@
 
 # Слова о себе и решения по записям
 
-[English](README.md) · **Русский**
+[English](README.md) · **Русский** · [Протокол чтения](https://github.com/beforeword/protocol/blob/main/protocol/ru.md)
 
 Кирилл Шебетов · Версия 1.4 · 3 октября 2026 года · [ORCID 0009-0001-6500-098X](https://orcid.org/0009-0001-6500-098X)
 
